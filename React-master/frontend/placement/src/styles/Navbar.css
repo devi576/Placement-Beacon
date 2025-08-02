@@ -1,0 +1,99 @@
+/* General Navbar Styles */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 40px; 
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  }
+  .navbar .left{
+    margin-left: 0px;
+    padding: 5px;
+  }
+  .navbar .hamburger {
+    cursor: pointer;
+    font-size: 24px;
+    color: white;
+
+    
+  }
+  
+  .navbar .logo {
+    font-size: 20px;
+    font-weight: bold;
+    left:60px;
+    position: absolute;
+   
+  }
+  
+
+  .sidenav {
+    position: fixed;
+    top: 0;
+    left: -250px; 
+    width: 250px;
+    height: 100%;
+    background-color: #333;
+    color: white;
+    overflow-x: hidden;
+    transition: left 0.3s ease-in-out; 
+    z-index: 1001;
+  }
+  
+  .sidenav.open {
+    left: 0;
+  }
+  
+  .sidenav .close-btn {
+    font-size: 24px;
+    padding: 10px;
+    cursor: pointer;
+    text-align: right;
+    color: white;
+  }
+  
+  .sidenav a {
+    display: block;
+    padding: 15px;
+    text-decoration: none;
+    color: white;
+    border-bottom: 1px solid #2d5058;
+  }
+  
+  .sidenav a:hover {
+    background-color: #6a6868;
+  }
+  
+ 
+  .content {
+    padding-top: 0px; 
+   margin: 0%;
+   width: 100%; 
+
+    background-color: #f9f9f9;
+    min-height: 100vh;
+    overflow-y: hidden;
+  }
+  .content::-webkit-scrollbar {
+    display: none;
+  }
+  
+  /* For Internet Explorer/Edge */
+  .content {
+    -ms-overflow-style: none;  /* Hides scrollbar in IE/Edge */
+  }
+ 
+  @media screen and (max-width: 768px) {
+    .navbar .logo {
+      font-size: 18px;
+    }
+  }
+  

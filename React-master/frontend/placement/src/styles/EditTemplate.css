@@ -1,0 +1,198 @@
+
+.create-resume-container {
+  width: 100%;
+  min-height: 100vh; 
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: flex-start; 
+  box-sizing: border-box; 
+  overflow-y: auto; 
+  background-color: #555555;
+}
+
+.create-resume-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.create-resume-header h1 {
+  font-size: 19px;
+  color: #fef8f8;
+  margin-top: 50px;
+}
+
+.create-resume-header .back-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.create-resume-header .back-btn:hover {
+  background-color: #0056b3;
+}
+
+
+.resume-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  max-width: 900px; 
+  box-sizing: border-box; 
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 12px;
+  font-size: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.form-group textarea {
+  min-height: 120px;
+}
+
+
+.form-actions {
+  text-align: center;
+}
+
+.form-actions .submit-btn {
+  padding: 12px 30px;
+  background-color: #262726;
+  color: rgb(249, 245, 245);
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 200px;
+}
+
+.submit-btn:hover {
+  background-color: #444645;
+}
+.form-actions .cancel-btn {
+  padding: 12px 30px;
+  background-color: #262726;
+  color: rgb(249, 245, 245);
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 200px;
+  margin-left: 10px;
+}
+
+.cancel-btn:hover {
+  background-color: #444645;
+}
+
+
+input[type="text"],
+input[type="email"],
+textarea {
+  background-color: #f9f9f9;
+  border: 1px solid #ccc;
+}
+
+textarea {
+  resize: vertical;
+}
+
+
+hr {
+  border: 0;
+  height: 1px;
+  background-color: #ddd;
+  margin: 20px 0;
+}
+
+@media (max-width: 768px) {
+  .create-resume-container {
+    width: 90%;
+  }
+
+  .create-resume-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .resume-form {
+    width: 100%;
+  }
+
+  .submit-btn {
+    width: 100%;
+  }
+  .cancel-btn {
+    width: 100%;
+    margin-top: 5px;
+    margin-right: 20px;
+  }
+
+  .form-group label {
+    font-size: 1rem;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    font-size: 1rem;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .create-resume-container {
+    width: 95%;
+  }
+
+  .resume-form {
+    gap: 15px;
+    width:100%
+  }
+
+  .form-group label {
+    font-size: 0.9rem;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    font-size: 0.9rem;
+    padding: 8px;
+  }
+
+  .submit-btn {
+    font-size: 1rem;
+    padding: 10px 20px;
+  }
+  .cancel-btn {
+    font-size: 1rem;
+    padding: 10px 20px;
+    margin-top: 5px;
+    margin-right: 5px;
+  }
+}

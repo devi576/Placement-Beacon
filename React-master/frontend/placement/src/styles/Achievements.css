@@ -1,0 +1,146 @@
+
+.achievements-container {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .achievements-container h2 {
+    text-align: center;
+    margin-top: 50px;
+    
+  }
+  
+
+  .achievements-container button {
+    padding: 10px 20px;
+    margin: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    background-color: #0a0b0a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+  }
+  
+  .achievements-container button:hover {
+    background-color: #3d3e3d;
+  }
+  
+  
+  .achievements-container .form-container {
+    display: block; 
+    margin-top: 100px;
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 10px 14px 16px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+    margin: 70px auto;
+  }
+  
+ 
+  .achievements-container .form-container input,
+  .form-container textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  .achievements-container .form-container button {
+    padding: 10px 20px;
+    margin: 5px;
+    background-color: #030303;
+    border: none;
+    color: white;
+    border-radius: 5px;
+  }
+  
+  .achievements-container .form-container button:hover {
+    background-color: #454647;
+  }
+  
+  
+  .achievements-container table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+  }
+  
+  .achievements-container table, th, td {
+    border: 1px solid #ddd;
+  }
+  
+  .achievements-container th, td {
+    padding: 12px;
+    text-align: left;
+  }
+  
+  .achievements-container th {
+    background-color: #f2f2f2;
+  }
+  
+ 
+  .achievements-container .table-container {
+    display: block;
+  }
+  
+  .achievements-container .form-visible .table-container {
+    display: none;
+  }
+  
+
+  @media (max-width: 768px) {
+    .achievements-container {
+      padding: 10px;
+    }
+  
+   .achievements-container  button {
+      width: 100%;
+      padding: 15px;
+      font-size: 14px;
+    }
+  
+   .achievements-container  .form-container {
+      width: 90%;
+      margin: 20px auto;
+    }
+  
+    .achievements-container .form-container input,
+    .form-container textarea {
+      font-size: 14px;
+    }
+  
+    .achievements-container .form-container button {
+      width: 100%;
+    }
+  
+    .achievements-container table {
+      font-size: 14px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .achievements-container h2 {
+      font-size: 24px;
+    }
+  
+    .achievements-container button {
+      font-size: 14px;
+      padding: 12px 20px;
+    }
+  
+   .achievements-container  .form-container input,
+    .form-container textarea {
+      font-size: 14px;
+    }
+  
+    .achievements-container .form-container button {
+      padding: 12px 20px;
+    }
+  }
+  

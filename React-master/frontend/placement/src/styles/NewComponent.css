@@ -1,0 +1,59 @@
+.newcomponent {
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    margin-top: 200px;
+  }
+  
+  .newcomponent-search-bar {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+  }
+  
+  .newcomponent-company-list {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .newcomponent-company-item {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    font-size: 18px;
+    cursor: pointer;
+  }
+  
+  .newcomponent-company-item:hover {
+    background-color: #f1f1f1;
+  }
+  
+  .newcomponent-company-details {
+    margin-top: 20px;
+    padding: 20px;
+    border-top: 2px solid #ddd;
+    background-color: #f9f9f9;
+  }
+  
+  .company-logo, .company-photo {
+    max-width: 200px;
+    max-height: 200px;
+    margin-bottom: 20px;
+  }
+  
+  .newcomponent-company-details h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+  
+  .newcomponent-company-details ul {
+    padding-left: 20px;
+  }
+  
+  .newcomponent-company-details a {
+    color: #007bff;
+    text-decoration: none;
+  }
+  

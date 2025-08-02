@@ -1,0 +1,168 @@
+/* General layout */
+.resume-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+
+.resume-top-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.resume-left-side {
+  flex: 1;
+  text-align: left;
+  width: 300px;
+  
+}
+
+.resume-left-side h1 {
+  font-size: 2rem;
+  color: #333;
+  margin-left: 130px;
+}
+
+.resume-create-btn {
+  background-color: #0b0b0c;
+  color: white;
+  font-size: 1.1rem;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+  width:60%;
+}
+
+.resume-create-btn:hover {
+  background-color: #535455;
+}
+
+.resume-desc {
+  margin-top: 20px;
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.resume-right-side {
+  flex: 1;
+  max-width: 500px;
+}
+
+.resume-image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+
+.resume-bottom-section {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.resume-guidelines {
+  flex: 1;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+}
+
+.resume-guidelines h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  color: #333;
+}
+
+.resume-guidelines ol {
+  padding-left: 20px;
+  list-style-type: decimal;
+  font-size: 1rem;
+}
+
+.resume-guidelines li {
+  margin-bottom: 10px;
+}
+
+
+.resume-sample-section {
+  flex: 1;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.view-sample-btn {
+  background-color: #090b0a;
+  color: white;
+  font-size: 1.1rem;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.view-sample-btn:hover {
+  background-color: #505451;
+}
+
+.sample-resume-image {
+  margin-top: 20px;
+}
+
+.sample-resume-image img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 8px;
+  border: 2px solid black;
+  box-shadow: 10px 10px 10px black;
+}
+
+
+@media (max-width: 768px) {
+  .resume-top-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .resume-left-side, .resume-right-side {
+    max-width: 100%;
+  }
+
+  .resume-create-btn {
+    width: 100%;
+    padding: 12px;
+  }
+
+  .resume-bottom-section {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .resume-guidelines, .resume-sample-section {
+    width: 100%;
+  }
+}
+
+@media (min-width: 769px) {
+  .resume-container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+}

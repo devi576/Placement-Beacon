@@ -1,0 +1,25 @@
+/* preview.css */
+
+.preview-container {
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .resume-preview {
+    margin-bottom: 20px;
+  }
+  
+  button {
+    padding: 10px 20px;
+    font-size: 1.2em;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  button:hover {
+    background-color: #45a049;
+  }
+  

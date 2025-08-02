@@ -1,0 +1,19 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+    
+     width:100%;
+  }
+  html::-webkit-scrollbar {
+    display: none;
+  }
+  
+
+html {
+    -ms-overflow-style: none;  
+  }

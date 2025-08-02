@@ -1,0 +1,78 @@
+.preparation-zone {
+    padding: 20px;
+    text-align: center;
+    margin-top: 30px;
+    background:linear-gradient(#4c4b4b,#353434,#333);
+    height: 94vh;
+    overflow: auto;
+    
+  }
+  .preparation-zone h1{
+    color: white;
+  }
+  
+  .company-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .company-card {
+    background-color: #f4f4f4;
+    border-radius: 8px;
+    padding: 20px;
+    width: 200px;
+    cursor: pointer;
+    text-align: center;
+    transition: transform 0.2s;
+    box-shadow: 10px 10px 5px rgb(244, 242, 242);
+  }
+  
+  .company-card:hover {
+    transform: scale(1.05);
+  }
+  
+  .company-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+  
+  .company-details {
+    text-align: left;
+    max-width: 600px;
+    margin: 0 auto;
+    border: 10px solid rgb(245, 241, 241);
+    padding: 30px;
+    background-color: white;
+    box-shadow: 5px 5px 5px white;
+    
+  }
+  
+  .back-button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    background-color: #151718;
+    color: white;
+    cursor: pointer;
+  }
+  
+  .back-button:hover {
+    background-color: #27292a;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .company-card {
+      width: 100%;
+    }
+  
+    .company-details {
+      padding: 10px;
+    }
+  }
+  
